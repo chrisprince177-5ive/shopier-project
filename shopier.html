@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPIER | Combined Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #333;
+    }
+    
+    header {
+      width: 100%;
+      padding: 1rem 2rem;
+      background-color: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+
+    header .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #000;
+    }
+    header .logo span {
+      color: #ff5722;
+    }
+
+    .top-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .cart-container {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .cart-container span {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: #ff5722;
+      color: white;
+      font-size: 0.75rem;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+
+    .action-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 2rem;
+      margin-top: 1rem;
+    }
+
+    .filter-btn {
+      background: #ff5722;
+      border: none;
+      padding: 0.7rem 1.4rem;
+      color: white;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .search-box {
+      width: 350px;
+      padding: 0.7rem 1.2rem;
+      border: 2px solid #ff5722;
+      border-radius: 15px;
+      outline: none;
+      font-size: 1rem;
+      background: transparent;
+    }
+
+    main {
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .product {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .price {
+      color: #ff5722;
+      font-weight: bold;
+      margin-bottom: 0.6rem;
+    }
+
+    footer {
+      width: 100%;
+      background: #152233;
+      color: white;
+      padding: 2rem 2rem 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .footer-head {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .footer-head span {
+      color: #ff5722;
+    }
+
+    .footer-text {
+      margin-bottom: 2rem;
+      color: #ccc;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 1.2rem;
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .bottom-footer {
+      text-align: center;
+      font-size: 0.9rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .bottom-footer span {
+      color: #ff5722;
+      font-weight: bold;
+    }
+
+    .legal-btns {
+      display: flex;
+      gap: 1rem;
+      justify-content: flex-end;
+      margin-bottom: 2rem;
+    }
+
+    .legal-btns button {
+      background: #ff5722;
+      padding: 10px 20px;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    .legal-btns .white-btn {
+      background: white;
+      border: 2px solid #ff5722;
+      color: #ff5722;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SHOP<span>IER</span></div>
+    <div class="top-right">
+      <div>Market</div>
+      <div class="cart-container">
+        🛒
+        <span>0</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="action-bar">
+    <button class="filter-btn">All</button>
+    <input type="text" class="search-box" placeholder="Search products...">
+  </div>
+
+  <main>
+    <div class="product">
+      <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg" alt="">
+      <div class="product-info">
+        <h3>Stylish Sneakers</h3>
+        <p>Comfortable and trendy design.</p>
+        <div class="price">$59.99</div>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/3394666/pexels-photo-3394666.jpeg" alt="">
+      <div class="product-info">
+        <h3>Wireless Headphones</h3>
+        <p>Clear sound. Noise cancelation.</p>
+        <div class="price">$89.99</div>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://images.pexels.com/photos/4144106/pexels-photo-4144106.jpeg" alt="">
+      <div class="product-info">
+        <h3>Travel Backpack</h3>
+        <p>Durable and spacious.</p>
+        <div class="price">$45.00</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-head">SHOP<span>IER</span></div>
+    <p class="footer-text">The best deals, delivered right to your door.</p>
+
+    <div class="social-icons">
+      <div>📘</div>
+      <div>📸</div>
+      <div>💼</div>
+    </div>
+
+    <div class="legal-btns">
+      <button>Terms of Service</button>
+      <button class="white-btn">Privacy Policy</button>
+    </div>
+
+    <div class="bottom-footer">
+      © 2025 SHOPIER. All rights reserved. <br><br>
+      Developed by <span>Chris Prince</span>, a Talented developer.
+    </div>
+  </footer>
+
+</body>
+</html>
